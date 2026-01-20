@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --brand-900: #0b2559;
+  --brand-800: #1e40af; /* blue-800 */
+  --brand-700: #1d4ed8; /* blue-700 */
+  --brand-600: #2563eb; /* blue-600 */
+  --brand-500: #3b82f6; /* blue-500 */
+  --brand-400: #60a5fa; /* blue-400 */
+  --accent: #06b6d4; /* cyan-500 */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--brand-500);
+  outline-offset: 2px;
+}
+
+.nav-blur {
+  backdrop-filter: saturate(180%) blur(10px);
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.gradient-btn {
+  background-image: linear-gradient(90deg, var(--brand-600), var(--accent));
+}
+
+.gradient-btn:hover {
+  filter: brightness(1.05);
+}
+
+.hero-accent {
+  background: radial-gradient(1000px 400px at 10% -20%, rgba(37, 99, 235, .12), transparent 60%),
+              radial-gradient(900px 400px at 90% -10%, rgba(6, 182, 212, .10), transparent 60%);
+}
+
+.card {
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}

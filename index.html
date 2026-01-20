@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Build, Design & Grow Your Online Presence | Digital Services</title>
+  <meta name="description" content="Expert Web Design, Development, SEO & Branding Services. Professional, modern, and SEO-friendly digital solutions to grow your online presence." />
+  <link rel="canonical" href="https://example.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Build, Design & Grow Your Online Presence" />
+  <meta property="og:description" content="Expert Web Design, Development, SEO & Branding Services." />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="https://dummyimage.com/1200x630/1e40af/ffffff&text=Digital+Services" />
+  <meta property="og:site_name" content="NextDigital" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Build, Design & Grow Your Online Presence" />
+  <meta name="twitter:description" content="Expert Web Design, Development, SEO & Branding Services." />
+  <meta name="twitter:image" content="https://dummyimage.com/1200x630/1e40af/ffffff&text=Digital+Services" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN (v4) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    :root{
+      --brand-900:#0b2559;
+      --brand-800:#1e40af; /* blue-800 */
+      --brand-700:#1d4ed8; /* blue-700 */
+      --brand-600:#2563eb; /* blue-600 */
+      --brand-500:#3b82f6; /* blue-500 */
+      --brand-400:#60a5fa; /* blue-400 */
+      --accent:#06b6d4; /* cyan-500 */
+    }
+    html{scroll-behavior:smooth}
+    body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"}
+    .focus-ring:focus-visible{outline:2px solid var(--brand-500); outline-offset:2px}
+    .nav-blur{backdrop-filter:saturate(180%) blur(10px); background:rgba(255,255,255,0.75)}
+    .gradient-btn{background-image:linear-gradient(90deg, var(--brand-600), var(--accent));}
+    .gradient-btn:hover{filter:brightness(1.05)}
+    .hero-accent{background:radial-gradient(1000px 400px at 10% -20%, rgba(37,99,235,.12), transparent 60%),
+                              radial-gradient(900px 400px at 90% -10%, rgba(6,182,212,.10), transparent 60%)}
+    .card{transition:transform .25s ease, box-shadow .25s ease}
+    .card:hover{transform:translateY(-4px)}
+  </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"NextDigital",
+    "url":"https://example.com/",
+    "logo":"https://dummyimage.com/200x200/1e40af/ffffff&text=N",
+    "sameAs":["https://facebook.com/","https://twitter.com/","https://www.linkedin.com/","https://instagram.com/"],
+    "description":"Expert Web Design, Development, SEO & Branding Services.",
+    "areaServed":"Worldwide",
+    "founder":"Certified Web Specialist",
+    "knowsAbout":["Web Design","Web Development","Graphic Design","SEO Services"],
+    "contactPoint":[{"@type":"ContactPoint","email":"info@example.com","contactType":"sales"}]
+  }
+  </script>
+</head>
+<body class="text-slate-800 bg-white">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed top-4 left-4 z-[60] bg-white text-slate-900 px-3 py-2 rounded shadow focus-ring">Skip to content</a>
+
+  <header class="fixed top-0 inset-x-0 z-50 nav-blur border-b border-slate-200/70" role="banner">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group" aria-label="NextDigital Home">
+        <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-blue-600 text-white shadow-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true">
+            <path d="M12 2l7 4v6c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-4z"/>
+          </svg>
+        </span>
+        <span class="text-lg font-semibold text-slate-900 tracking-tight">NextDigital</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+        <a href="#home" class="nav-link text-sm font-medium text-slate-700 hover:text-blue-700 transition-colors focus-ring" data-nav="home">Home</a>
+        <a href="#services" class="nav-link text-sm font-medium text-slate-700 hover:text-blue-700 transition-colors focus-ring" data-nav="services">Services</a>
+        <a href="#portfolio" class="nav-link text-sm font-medium text-slate-700 hover:text-blue-700 transition-colors focus-ring" data-nav="portfolio">Portfolio</a>
+        <a href="#about" class="nav-link text-sm font-medium text-slate-700 hover:text-blue-700 transition-colors focus-ring" data-nav="about">About</a>
+        <a href="#contact" class="nav-link text-sm font-medium text-slate-700 hover:text-blue-700 transition-colors focus-ring" data-nav="contact">Contact</a>
+      </nav>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-white gradient-btn shadow focus-ring" aria-label="Get a Quote">Get a Quote</a>
+      </div>
+      <button id="mobileMenuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-md border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 focus-ring" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white" role="dialog" aria-label="Mobile Menu">
+      <div class="px-4 py-3 flex flex-col gap-3">
+        <a href="#home" class="py-2 text-slate-700 hover:text-blue-700 focus-ring">Home</a>
+        <a href="#services" class="py-2 text-slate-700 hover:text-blue-700 focus-ring">Services</a>
+        <a href="#portfolio" class="py-2 text-slate-700 hover:text-blue-700 focus-ring">Portfolio</a>
+        <a href="#about" class="py-2 text-slate-700 hover:text-blue-700 focus-ring">About</a>
+        <a href="#contact" class="py-2 text-slate-700 hover:text-blue-700 focus-ring">Contact</a>
+        <a href="#contact" class="mt-1 inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-white gradient-btn shadow focus-ring">Get a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="pt-16" role="main">
+    <!-- Hero Section -->
+    <section id="home" class="relative hero-accent overflow-hidden">
+      <div class="absolute -z-10 right-[-10%] top-[-10%] h-72 w-72 rounded-full bg-blue-100 blur-2xl opacity-60"></div>
+      <div class="absolute -z-10 left-[-10%] bottom-[-10%] h-72 w-72 rounded-full bg-cyan-100 blur-2xl opacity-60"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+          <div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900">
+              Build, Design & Grow Your Online Presence
+            </h1>
+            <p class="mt-5 text-lg text-slate-600 max-w-2xl">
+              Expert Web Design, Development, SEO & Branding Services.
+            </p>
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#contact" class="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm sm:text-base font-semibold text-white gradient-btn shadow-md transition-all focus-ring" aria-label="Get a Free Quote">
+                Get a Free Quote
+              </a>
+              <a href="#portfolio" class="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm sm:text-base font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-100 transition-all focus-ring" aria-label="View Portfolio">
+                View Portfolio
+              </a>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="absolute -inset-6 rounded-3xl bg-gradient-to-r from-blue-100 to-cyan-100 blur opacity-70 -z-10"></div>
+            <div class="aspect-[4/3] rounded-3xl border border-slate-200 bg-white shadow-sm p-6 flex items-center justify-center">
+              <div class="text-center">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="mx-auto h-16 w-16 text-blue-600" aria-hidden="true">
+                  <path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8l-4 4V5Z" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <p class="mt-4 text-slate-700 font-medium">High-performance websites with modern design</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">My Services</h2>
+          <p class="mt-3 text-slate-600">End-to-end digital services designed to help you stand out and grow.</p>
+        </header>
+        <div class="mt-10 grid gap-6 sm:gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Web Design -->
+          <article class="card group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg" aria-labelledby="svc-design-title">
+            <div class="h-12 w-12 rounded-lg bg-blue-50 text-blue-700 inline-flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8l-5 3 0-14Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3 id="svc-design-title" class="mt-4 text-xl font-semibold text-slate-900">Web Design</h3>
+            <p class="mt-2 text-slate-600">Clean, conversion-focused UI/UX tailored to your brand.</p>
+            <a href="#contact" class="mt-4 inline-flex items-center text-sm font-medium text-blue-700 hover:text-blue-800 focus-ring" aria-label="Learn more about Web Design">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="ml-1 h-4 w-4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <!-- Web Development -->
+          <article class="card group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg" aria-labelledby="svc-dev-title">
+            <div class="h-12 w-12 rounded-lg bg-blue-50 text-blue-700 inline-flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13 5l-2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 id="svc-dev-title" class="mt-4 text-xl font-semibold text-slate-900">Web Development</h3>
+            <p class="mt-2 text-slate-600">Fast, scalable builds with modern frameworks and best practices.</p>
+            <a href="#contact" class="mt-4 inline-flex items-center text-sm font-medium text-blue-700 hover:text-blue-800 focus-ring" aria-label="Learn more about Web Development">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="ml-1 h-4 w-4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <!-- Graphic Design -->
+          <article class="card group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg" aria-labelledby="svc-graphic-title">
+            <div class="h-12 w-12 rounded-lg bg-blue-50 text-blue-700 inline-flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M2 22l7-3 9-9a3 3 0 0 0-4.24-4.24L4.76 14 2 22zM14.5 5.5l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 id="svc-graphic-title" class="mt-4 text-xl font-semibold text-slate-900">Graphic Design</h3>
+            <p class="mt-2 text-slate-600">Brand identities, logos, and assets that captivate and convert.</p>
+            <a href="#contact" class="mt-4 inline-flex items-center text-sm font-medium text-blue-700 hover:text-blue-800 focus-ring" aria-label="Learn more about Graphic Design">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="ml-1 h-4 w-4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+          <!-- SEO Services -->
+          <article class="card group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg" aria-labelledby="svc-seo-title">
+            <div class="h-12 w-12 rounded-lg bg-blue-50 text-blue-700 inline-flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M21 21l-4.35-4.35M10 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 id="svc-seo-title" class="mt-4 text-xl font-semibold text-slate-900">SEO Services</h3>
+            <p class="mt-2 text-slate-600">Results-driven strategies to boost visibility and organic traffic.</p>
+            <a href="#contact" class="mt-4 inline-flex items-center text-sm font-medium text-blue-700 hover:text-blue-800 focus-ring" aria-label="Learn more about SEO Services">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="ml-1 h-4 w-4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Me -->
+    <section id="why" class="py-16 sm:py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Why Choose Me</h2>
+          <p class="mt-3 text-slate-600">Focused on quality, creativity, and measurable results.</p>
+        </header>
+        <div class="mt-10 grid gap-6 sm:gap-8 grid-cols-1 sm:grid-cols-3">
+          <article class="card rounded-2xl bg-white border border-slate-200 p-6 shadow-sm hover:shadow-md" aria-labelledby="feat-fast-title">
+            <div class="h-12 w-12 rounded-lg bg-blue-50 text-blue-700 inline-flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M13 3l-1 9h9l-9 9 1-9H4l9-9z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 id="feat-fast-title" class="mt-4 text-xl font-semibold text-slate-900">Fast & Reliable</h3>
+            <p class="mt-2 text-slate-600">Optimized performance, dependable delivery, and solid support.</p>
+          </article>
+          <article class="card rounded-2xl bg-white border border-slate-200 p-6 shadow-sm hover:shadow-md" aria-labelledby="feat-creative-title">
+            <div class="h-12 w-12 rounded-lg bg-blue-50 text-blue-700 inline-flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M12 3l2.09 6.26H21l-4.91 3.56L17.18 21 12 16.9 6.82 21l1.09-8.18L3 9.26h6.91L12 3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 id="feat-creative-title" class="mt-4 text-xl font-semibold text-slate-900">Modern & Creative</h3>
+            <p class="mt-2 text-slate-600">Fresh, contemporary aesthetics aligned with your brand voice.</p>
+          </article>
+          <article class="card rounded-2xl bg-white border border-slate-200 p-6 shadow-sm hover:shadow-md" aria-labelledby="feat-seo-title">
+            <div class="h-12 w-12 rounded-lg bg-blue-50 text-blue-700 inline-flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M3 12h4l3 8 4-16 3 8h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 id="feat-seo-title" class="mt-4 text-xl font-semibold text-slate-900">Results Driven SEO</h3>
+            <p class="mt-2 text-slate-600">Data-led strategies that improve rankings and ROI.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Portfolio</h2>
+          <p class="mt-3 text-slate-600">Selected work across web, e‑commerce, branding, and product design.</p>
+        </header>
+        <div class="mt-10 grid gap-6 sm:gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Website Redesign -->
+          <article class="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-lg card" aria-labelledby="pf-1-title">
+            <div class="aspect-[16/10] bg-slate-100">
+              <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?q=80&w=1200&auto=format&fit=crop" alt="Website Redesign thumbnail" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5">
+              <h3 id="pf-1-title" class="text-lg font-semibold text-slate-900">Website Redesign</h3>
+            </div>
+          </article>
+          <!-- E-Commerce Site -->
+          <article class="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-lg card" aria-labelledby="pf-2-title">
+            <div class="aspect-[16/10] bg-slate-100">
+              <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1200&auto=format&fit=crop" alt="E-Commerce Site thumbnail" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5">
+              <h3 id="pf-2-title" class="text-lg font-semibold text-slate-900">E-Commerce Site</h3>
+            </div>
+          </article>
+          <!-- Logo & Branding -->
+          <article class="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-lg card" aria-labelledby="pf-3-title">
+            <div class="aspect-[16/10] bg-slate-100">
+              <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?q=80&w=1200&auto=format&fit=crop" alt="Logo & Branding thumbnail" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5">
+              <h3 id="pf-3-title" class="text-lg font-semibold text-slate-900">Logo & Branding</h3>
+            </div>
+          </article>
+          <!-- Landing Page -->
+          <article class="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-lg card" aria-labelledby="pf-4-title">
+            <div class="aspect-[16/10] bg-slate-100">
+              <img src="https://images.unsplash.com/photo-1522199670076-2852f80289c7?q=80&w=1200&auto=format&fit=crop" alt="Landing Page thumbnail" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5">
+              <h3 id="pf-4-title" class="text-lg font-semibold text-slate-900">Landing Page</h3>
+            </div>
+          </article>
+          <!-- Mobile App Design -->
+          <article class="group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-lg card" aria-labelledby="pf-5-title">
+            <div class="aspect-[16/10] bg-slate-100">
+              <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1200&auto=format&fit=crop" alt="Mobile App Design thumbnail" class="h-full w-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5">
+              <h3 id="pf-5-title" class="text-lg font-semibold text-slate-900">Mobile App Design</h3>
+            </div>
+          </article>
+        </div>
+        <div class="mt-8">
+          <a href="#portfolio" class="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-100 transition-all focus-ring" aria-label="View Full Portfolio">
+            View Full Portfolio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 sm:py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Client Testimonials</h2>
+          <p class="mt-3 text-slate-600">What clients say about working together.</p>
+        </header>
+        <div class="mt-10 grid gap-6 sm:gap-8 grid-cols-1 md:grid-cols-3">
+          <!-- Testimonial 1 -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md card" aria-label="Testimonial from Client 1">
+            <div class="flex items-start gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M7 10h3v7H6v-5c0-3 2-5 5-5v3c-1.5 0-3 1.5-3 3zm7 0h3v7h-4v-5c0-3 2-5 5-5v3c-1.5 0-3 1.5-3 3z"/></svg>
+              </span>
+              <p class="text-slate-700">“Delivered beyond expectations. The new site is fast, beautiful, and already converting better.”</p>
+            </div>
+            <div class="mt-4 flex items-center gap-3">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">AB</span>
+              <div>
+                <p class="text-sm font-semibold text-slate-900">Alex Brown</p>
+                <p class="text-xs text-slate-500">Founder, Fintech Co.</p>
+              </div>
+            </div>
+          </article>
+          <!-- Testimonial 2 -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md card" aria-label="Testimonial from Client 2">
+            <div class="flex items-start gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M7 10h3v7H6v-5c0-3 2-5 5-5v3c-1.5 0-3 1.5-3 3zm7 0h3v7h-4v-5c0-3 2-5 5-5v3c-1.5 0-3 1.5-3 3z"/></svg>
+              </span>
+              <p class="text-slate-700">“Creative, communicative, and super efficient. Our brand finally feels cohesive online.”</p>
+            </div>
+            <div class="mt-4 flex items-center gap-3">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">JL</span>
+              <div>
+                <p class="text-sm font-semibold text-slate-900">Julia Lee</p>
+                <p class="text-xs text-slate-500">Marketing Lead, Retailer</p>
+              </div>
+            </div>
+          </article>
+          <!-- Testimonial 3 -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md card" aria-label="Testimonial from Client 3">
+            <div class="flex items-start gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-blue-600 text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M7 10h3v7H6v-5c0-3 2-5 5-5v3c-1.5 0-3 1.5-3 3zm7 0h3v7h-4v-5c0-3 2-5 5-5v3c-1.5 0-3 1.5-3 3z"/></svg>
+              </span>
+              <p class="text-slate-700">“SEO impact was immediate. We saw ranking improvements and more qualified leads.”</p>
+            </div>
+            <div class="mt-4 flex items-center gap-3">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">RM</span>
+              <div>
+                <p class="text-sm font-semibold text-slate-900">Ravi Mehta</p>
+                <p class="text-xs text-slate-500">COO, SaaS Startup</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">About Me</h2>
+          <p class="mt-3 text-slate-600">I design and build high-quality digital experiences with a focus on growth.</p>
+        </header>
+        <div class="mt-10 grid gap-8 lg:gap-12 grid-cols-1 lg:grid-cols-[1fr,1.5fr] items-center">
+          <div>
+            <div class="relative w-full max-w-md lg:max-w-none">
+              <div class="absolute -inset-3 rounded-2xl bg-gradient-to-tr from-blue-100 to-cyan-100 blur -z-10"></div>
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop" alt="Profile photo" class="rounded-2xl border border-slate-200 shadow-sm w-full object-cover aspect-square" loading="lazy">
+            </div>
+          </div>
+          <div>
+            <p class="text-slate-700 leading-relaxed">With a background in design and engineering, I help brands turn ideas into fast, accessible, and beautiful digital products. I combine modern frameworks with data-informed decisions to deliver results.</p>
+            <ul class="mt-6 space-y-3">
+              <li class="flex items-start gap-3"><span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-blue-50 text-blue-700" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span class="text-slate-800 font-medium">5+ Years Experience</span></li>
+              <li class="flex items-start gap-3"><span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-blue-50 text-blue-700" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span> <span class="text-slate-800 font-medium">Skilled in React, Next.js  & SEO</span></li>
+              <li class="flex items-start gap-3"><span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-blue-50 text-blue-700" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span class="text-slate-800 font-medium">Certified Web Specialist</span></li>
+              <li class="flex items-start gap-3"><span class="mt-1 inline-flex h-6 w-6 items-center justify-center rounded-full bg-blue-50 text-blue-700" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"><path d="M12 21s-6-4.35-6-10a6 6 0 0 1 12 0c0 5.65-6 10-6 10z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span class="text-slate-800 font-medium">Passionate about creating digital success</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 sm:py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Contact</h2>
+          <p class="mt-3 text-slate-600">Choose the best way to get in touch.</p>
+        </header>
+        <div class="mt-10 grid gap-6 sm:gap-8 grid-cols-1 md:grid-cols-3">
+          <!-- Email -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md card" aria-label="Email contact option">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-blue-50 text-blue-700">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="1.5"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-semibold text-slate-900">Email: info@example.com</h3>
+                <a href="mailto:info@example.com" class="text-sm font-medium text-blue-700 hover:text-blue-800 focus-ring">Send Email</a>
+              </div>
+            </div>
+          </article>
+          <!-- WhatsApp -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md card" aria-label="WhatsApp contact option">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-blue-50 text-blue-700">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M12 22a9 9 0 1 1 0-18 9 9 0 0 1 0 18z" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 18l.8-3a6.5 6.5 0 1 1 2.7 2.7l-3 .8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-semibold text-slate-900">WhatsApp: Chat Now</h3>
+                <a href="#" class="text-sm font-medium text-blue-700 hover:text-blue-800 focus-ring" aria-label="Open WhatsApp chat">Open Chat</a>
+              </div>
+            </div>
+          </article>
+          <!-- Schedule a Call -->
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md card" aria-label="Schedule a call option">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-blue-50 text-blue-700">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" class="h-6 w-6" aria-hidden="true"><path d="M8 2v4M16 2v4M4 9h16M5 9v11h14V9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-semibold text-slate-900">Schedule a Call: Book a Meeting</h3>
+                <a href="#" class="text-sm font-medium text-blue-700 hover:text-blue-800 focus-ring" aria-label="Book a meeting">Book Now</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get In Touch Section -->
+    <section id="get-in-touch" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-8 lg:gap-12 grid-cols-1 lg:grid-cols-2 items-start">
+          <div>
+            <header>
+              <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Get In Touch</h2>
+              <p class="mt-3 text-slate-600">Tell me a bit about your project and I’ll get back to you shortly.</p>
+            </header>
+            <form id="contactForm" class="mt-8 space-y-5" aria-label="Contact form">
+              <div>
+                <label for="name" class="block text-sm font-medium text-slate-700">Your Name</label>
+                <input id="name" name="name" type="text" required autocomplete="name" class="mt-2 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-slate-900 placeholder-slate-400 shadow-sm focus:border-blue-500 focus:ring-2 focus:ring-blue-200" placeholder="Jane Doe" />
+              </div>
+              <div>
+                <label for="email" class="block text-sm font-medium text-slate-700">Email Address</label>
+                <input id="email" name="email" type="email" required autocomplete="email" class="mt-2 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-slate-900 placeholder-slate-400 shadow-sm focus:border-blue-500 focus:ring-2 focus:ring-blue-200" placeholder="jane@example.com" />
+              </div>
+              <button type="submit" class="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white gradient-btn shadow-md focus-ring" aria-label="Send Message">Send Message</button>
+              <p id="formStatus" class="text-sm text-slate-600" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+          <div>
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+              <h3 class="text-lg font-semibold text-slate-900">Follow on Social</h3>
+              <p class="mt-2 text-slate-600">Connect and see more work and insights.</p>
+              <div class="mt-4 flex items-center gap-3">
+                <a href="#" aria-label="Facebook" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white border border-slate-200 text-slate-600 hover:text-blue-700 hover:border-blue-200 shadow-sm focus-ring">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M13 22v-8h3l1-4h-4V8c0-1.1.9-2 2-2h2V2h-3a5 5 0 0 0-5 5v3H7v4h2v8h4z"/></svg>
+                </a>
+                <a href="#" aria-label="Twitter" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white border border-slate-200 text-slate-600 hover:text-blue-700 hover:border-blue-200 shadow-sm focus-ring">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M22 5.92c-.77.34-1.6.57-2.46.67a4.27 4.27 0 0 0 1.87-2.36 8.47 8.47 0 0 1-2.7 1.03 4.24 4.24 0 0 0-7.23 3.87 12.03 12.03 0 0 1-8.73-4.43 4.24 4.24 0 0 0 1.31 5.66c-.65-.02-1.27-.2-1.81-.5v.05c0 2.06 1.47 3.78 3.42 4.17-.36.1-.75.16-1.14.16-.28 0-.55-.03-.82-.08.56 1.74 2.17 3 4.08 3.04A8.51 8.51 0 0 1 2 19.54 12.01 12.01 0 0 0 8.29 21c7.55 0 11.68-6.26 11.68-11.7 0-.18 0-.36-.01-.53A8.4 8.4 0 0 0 22 5.92z"/></svg>
+                </a>
+                <a href="#" aria-label="LinkedIn" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white border border-slate-200 text-slate-600 hover:text-blue-700 hover:border-blue-200 shadow-sm focus-ring">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M6.94 21H3.56V8.62h3.38V21zM5.25 7.05c-1.05 0-1.88-.86-1.88-1.92S4.2 3.2 5.25 3.2c1.04 0 1.88.86 1.88 1.93 0 1.06-.84 1.92-1.88 1.92zM21 21h-3.38v-6.39c0-1.52-.03-3.48-2.12-3.48-2.12 0-2.44 1.66-2.44 3.37V21H9.69V8.62h3.25v1.69h.05c.45-.85 1.55-1.74 3.2-1.74 3.42 0 4.05 2.25 4.05 5.18V21z"/></svg>
+                </a>
+                <a href="#" aria-label="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white border border-slate-200 text-slate-600 hover:text-blue-700 hover:border-blue-200 shadow-sm focus-ring">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.75-.88a.88.88 0 1 1 0 1.76.88.88 0 0 1 0-1.76z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-blue-600 text-white shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-4z"/></svg>
+          </span>
+          <span class="text-slate-900 font-semibold">NextDigital</span>
+          <span class="hidden md:inline text-slate-400">•</span>
+          <span class="text-slate-500">© <span id="year"></span> NextDigital. All rights reserved.</span>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+            <li><a href="#home" class="text-slate-600 hover:text-blue-700 focus-ring">Home</a></li>
+            <li><a href="#services" class="text-slate-600 hover:text-blue-700 focus-ring">Services</a></li>
+            <li><a href="#portfolio" class="text-slate-600 hover:text-blue-700 focus-ring">Portfolio</a></li>
+            <li><a href="#about" class="text-slate-600 hover:text-blue-700 focus-ring">About</a></li>
+            <li><a href="#contact" class="text-slate-600 hover:text-blue-700 focus-ring">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="mt-4 text-xs text-slate-500">Built with modern best practices and a Next.js-inspired architecture, styled with Tailwind CSS.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+    });
+    mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      if (!mobileMenu.classList.contains('hidden')) mobileMenu.classList.add('hidden');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Active nav link on scroll
+    const sectionIds = ['home','services','portfolio','about','contact'];
+    const navLinks = Array.from(document.querySelectorAll('a.nav-link'));
+    const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+
+    function setActiveLink() {
+      let current = 'home';
+      const scrollPos = window.scrollY + 120; // offset for fixed header
+      sections.forEach(sec => {
+        if (sec.offsetTop <= scrollPos) current = sec.id;
+      });
+      navLinks.forEach(link => {
+        const isActive = link.getAttribute('data-nav') === current;
+        link.classList.toggle('text-blue-700', isActive);
+        link.classList.toggle('text-slate-700', !isActive);
+        link.setAttribute('aria-current', isActive ? 'page' : 'false');
+      });
+    }
+    setActiveLink();
+    window.addEventListener('scroll', setActiveLink, { passive: true });
+
+    // Contact form handler (demo)
+    const form = document.getElementById('contactForm');
+    const statusEl = document.getElementById('formStatus');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      if (!data.name || !data.email) return;
+      statusEl.textContent = 'Sending...';
+      setTimeout(() => {
+        statusEl.textContent = 'Thanks! Your message has been sent.';
+        form.reset();
+      }, 700);
+    });
+  </script>
+</body>
+</html>
